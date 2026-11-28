@@ -46,3 +46,5 @@ In **Overview & Pairing → Connectivity & Security Settings**, choose:
 - **CPU Package Temperatures:** On some motherboards, Windows restricts ring-0 hardware sensor access for non-admin apps. Run `DeskPulseHost.exe` as Administrator if CPU package temperatures show `N/A`.
 - **Firewall:** Allow `DeskPulseHost.exe` on Private networks when prompted by Windows Defender Firewall so ports `51820` (WebSocket/HTTP) and `51821` (UDP discovery) stay reachable on LAN.
 - **Privacy & Security:** API keys are stored locally using Windows DPAPI encryption (`%AppData%\DeskPulseHost\config.json`). Enable **E2E Frame Encryption (AES-256-GCM)** on both Windows and Android if you want encrypted WebSocket frames in addition to TLS.
+- download
+- https://github.com/LGM356/deskpluse/releases/tag/v1.0.0
