@@ -22,6 +22,11 @@ Grab the latest builds from the **Releases** section of this repository:
 | :--- | :--- | :--- |
 | **Windows (Host)** | `DeskPulseHost-win-x64-portable.zip` | Windows 10 / 11 (x64) — portable, no installer required |
 | **Android (Display)** | `DeskPulse.apk` | Android 8.0+ |
+##SCREENSHOTS
+<img width="1451" height="1001" alt="image" src="https://github.com/user-attachments/assets/6f7b2958-5a56-4557-afa0-630d4d7d0293" />
+<img width="1600" height="722" alt="image" src="https://github.com/user-attachments/assets/f7aef7bf-85ad-4c29-a832-e061d824f885" />
+<img width="1600" height="722" alt="image" src="https://github.com/user-attachments/assets/e63d62c4-325d-4f73-917c-c449f1497d2b" />
+<img width="1600" height="722" alt="image" src="https://github.com/user-attachments/assets/7b569d06-3d24-4245-8310-8b98ddcfbdab" />
 
 ## Quick Start
 
